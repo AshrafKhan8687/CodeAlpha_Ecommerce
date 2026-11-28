@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">ShopEase</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+               <a href="#cart" class="cart">
+               🛒 Cart (<span id="cart-count">0</span>)
+               </a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Discover Your Style</h1>
+
+            <p>
+                Find the best products at amazing prices.
+                Shop your favorites today!
+            </p>
+
+            <a href="#products" class="btn">Shop Now</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+  <section class="categories" id="categories">
+
+    <h2>Shop By Category</h2>
+
+    <div class="category-container">
+
+        <button onclick="filterProducts('All')">All Products</button>
+
+        <button onclick="filterProducts('Electronics')">
+            📱 Electronics
+        </button>
+
+        <button onclick="filterProducts('Fashion')">
+            👕 Fashion
+        </button>
+
+        <button onclick="filterProducts('Shoes')">
+            👟 Shoes
+        </button>
+
+        <button onclick="filterProducts('Accessories')">
+            ⌚ Accessories
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- Products -->
+     <section class="products" id="products">
+
+    <h2>Our Products</h2>
+
+    <div class="product-container" id="product-container">
+
+        <!-- Products will appear here through JavaScript -->
+
+    </div>
+
+</section>
+<section class="product-details" id="product-details" style="display: none;"></section>
+   <!-- Shopping Cart -->
+
+<section class="shopping-cart" id="cart">
+
+    <h2>My Shopping Cart</h2>
+
+    <div id="cart-items">
+
+        <p>Your cart is empty!</p>
+
+    </div>
+
+    <div class="cart-total">
+
+        <h3>Total: Rs. <span id="total-price">0</span></h3>
+
+        <button id="checkout-btn">Proceed to Checkout</button>
+
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h2>ShopEase</h2>
+
+        <p>Shopping made simple and easy.</p>
+
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/session.js"></script>
+
+</body>
+</html>
